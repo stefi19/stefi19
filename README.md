@@ -1,13 +1,13 @@
 # 👋 Hi, I'm Stefi
 
-🎓 Third-year Computer Engineering Student @ UTCN <br>
-💻 Software Engineering Intern @ Microsoft | Research Contributor | Product Owner Intern @ Wolfpack Digital <br>
-🧠 Passionate about low-level programming, hardware, systems programming, software engineering, and tech-driven problem-solving
+🎓 Fourth-year Computer Engineering Student @ UTCN <br>
+💻 Software Engineering @ Microsoft | Research Contributor <br>
+🧠 Passionate about cloud infrastructure, low-level programming, hardware, systems programming, software engineering, and tech-driven problem-solving
 
 ## 🧰 Tech Stack
 
 ```bash
-💻 Languages: Java, C, C++, C#, Python, VHDL, SQL
+💻 Languages: Java, C, C++, C#, Python, VHDL, SQL, Rust
 🌐 Web: HTML, CSS, JavaScript, Django, React
 🔌 Hardware: Arduino, Microcontrollers, FPGA
 🧰 Tools: Git, GitHub, Linux, PostgreSQL, Unity, Docker
